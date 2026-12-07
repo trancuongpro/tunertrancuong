@@ -1,20 +1,5 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+### Tuner Đo Âm Chuẩn Được Phát Triển Bởi Trần Cường Zalo 0907860662
 
-# Run and deploy your AI Studio app
+<br>
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/95b5c2aa-3e59-4b9d-8a56-0f3cf818b81a
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+![ICON](favicon.io)
