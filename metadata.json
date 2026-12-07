@@ -1,0 +1,6 @@
+{
+  "name": "Instrument Tuner",
+  "description": "Ứng dụng so dây nhạc cụ chuẩn quốc tế, hiển thị chi tiết tần số, độ lệch cents, kim chỉ chính xác và đổi màu xanh/đỏ mượt mà khi đúng nốt.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

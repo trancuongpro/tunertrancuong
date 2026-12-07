@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes neon-flash {
+  0%, 100% {
+    color: #22d3ee;
+    text-shadow: 0 0 6px rgba(34, 211, 238, 0.9), 0 0 14px rgba(34, 211, 238, 0.55);
+    opacity: 1;
+  }
+  20% {
+    color: #4ade80;
+    text-shadow: 0 0 6px rgba(74, 222, 128, 0.9), 0 0 14px rgba(74, 222, 128, 0.55);
+    opacity: 0.78;
+  }
+  40% {
+    color: #f472b6;
+    text-shadow: 0 0 6px rgba(244, 114, 182, 0.95), 0 0 14px rgba(244, 114, 182, 0.6);
+    opacity: 1;
+  }
+  60% {
+    color: #facc15;
+    text-shadow: 0 0 6px rgba(250, 204, 21, 0.95), 0 0 14px rgba(250, 204, 21, 0.55);
+    opacity: 0.8;
+  }
+  80% {
+    color: #c084fc;
+    text-shadow: 0 0 6px rgba(192, 132, 252, 0.95), 0 0 14px rgba(192, 132, 252, 0.6);
+    opacity: 1;
+  }
+}
+
+.animate-neon-flash {
+  animation: neon-flash 2.2s linear infinite;
+}
