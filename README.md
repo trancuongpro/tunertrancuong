@@ -2,4 +2,4 @@
 
 <br>
 
-![ICON](favicon.io)
+![ICON](favicon.ico)
